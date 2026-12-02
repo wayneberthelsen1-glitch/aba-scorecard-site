@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABA Scorecard – Support</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #ea580c;
+      --accent-hover: #c2410c;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #ffffff;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 1.05rem;
+    }
+    nav {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    nav a:hover, nav a.active {
+      color: var(--accent);
+    }
+    main {
+      max-width: 780px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+    h3 {
+      margin-bottom: 0.35rem;
+      font-size: 1.05rem;
+    }
+    p { margin-top: 0; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.7rem 1.3rem;
+      border-radius: 8px;
+      font-weight: 600;
+      margin-top: 0.5rem;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ABA Scorecard</h1>
+    <p>Field, 3D &amp; Target Archery Scoring Companion</p>
+  </header>
+
+  <nav>
+    <a href="index.html" class="active">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="delete-account.html">Account Deletion</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Contact &amp; Technical Support</h2>
+      <p>Need assistance with <strong>ABA Scorecard</strong>, want to report a bug, or have a suggestion for future round formats? Get in touch directly with the developer.</p>
+      <p><strong>Developer:</strong> Wayne Berthelsen (Queensland, Australia)<br />
+         <strong>Email:</strong> <a href="mailto:wayneberthelsen1@gmail.com">[Insert Support Email Address]</a></p>
+      <a class="btn" href="mailto:[Insert Support Email Address]?subject=ABA%20Scorecard%20Support">Email Support</a>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>Where is my scoring and profile data stored?</h3>
+      <p>All archer profiles, scorecards, and round histories are stored locally on your device. We do not collect or upload your personal data to external servers.</p>
+
+      <h3>How do I back up or share a scorecard?</h3>
+      <p>Open any completed or active round and use the built-in export or share option to send a copy via email, messaging, or Files using your device's native share sheet.</p>
+
+      <h3>How do I delete my account and app data?</h3>
+      <p>You can permanently erase your local account and all stored scorecards directly inside the app via <strong>Settings / Profile &rarr; Delete Account</strong>, or by uninstalling the app. Full instructions are available on our <a href="delete-account.html">Account Deletion page</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Wayne Berthelsen &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="delete-account.html">Account Deletion</a>
+  </footer>
+</body>
+</html>
